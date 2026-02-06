@@ -47,52 +47,19 @@ To complete the project:
 
 [OSI Model](https://www.cloudflare.com/fr-fr/learning/ddos/glossary/open-systems-interconnection-model-osi/)
 
-7 - Application Layer(https(Web browser),FTP(Downoald),SMTP(mail));
+Application → HTTP requests the web page
 
-6 - Presntation Layer (tarnsfer Data (Application) to machine language(Data-> Translition-> Data compression));
-Encryption
+Presentation → HTTPS encryption
 
-5 -Session Layer: 
-    -Transmission Mode(Simplex mode/Half-duplex mode/Full-duplex mode);
-    -Authentication
-    -Authorization
-    -Session Management
+Session → Session establishment
 
-7-6-5(Software Layrs)
+Transport → TCP segments the data
 
+Network → IP addressing and routing
 
-4 -Transport Layer 
-    1-data transfer (Data -> segmentation(order /sequence number) -> desgmentation);
-    2- Flow control (Transfer rate);
-    3- Determine Protocol :
-        - TCP(Transmission control Protocol) = connection - orientd transmission
-        - UDP(User Datagram Protocol) = connection-less transmission 
+Data Link → MAC addressing and switching
 
-
-3- Network Layer
-    1-Logical Addressing
-        (IP recepteur + IP emitteur + Data Segment) = Packet(data unit)
-
-    2- Routing (choice best route ( Protocols RIP - OSPF));
-
-
-2- Data Link Layer:(framing - Access for media for upper layers)
-    MAC Address -> Media Access Control 
-    ( MACR+MACS+ IP recepteur + IP emitteur + Data Segment + Trail) = Frame (data unit) == Frame Encpasulation
-    != Frame Decpsulation 
-
-    1-uppers Layer --> Acces The media --> tarnsmisison media(cable ,sans fil)
-    2- ERROR Detection &Correction 
-        - Parity Checking (stream of bits  parity is odd the parity = 1 else parity is even  =  0)
-        - Check Sum (parity)
-        - CRC (Cyclic redundancy check)
-        - CSMA (carrier Sense Multiple Access) evite collision
-
-
-1 - Physical Layer
-
-    Bits -> Signals -> media 
-
+Physical → Bits transmitted over the cable
 
 [TCP/IP](https://www.frameip.com/tcpip/)
 5-Application(HTTPS,TLS,DNS)
